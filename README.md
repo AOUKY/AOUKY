@@ -18,6 +18,3 @@ I am a software engineer specializing in scalable backend architecture, distribu
 ### 🌐 Let's Connect
 *   **LinkedIn:** www.linkedin.com/in/hamza-aouky
 *   **Email:** aoukyhamza@gmail.com
-
----
-*Currently seeking a 6-month end-of-studies Full Stack / Backend Engineering Internship.*
